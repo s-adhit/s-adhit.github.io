@@ -17,11 +17,13 @@ The phenomenon in which the model learns the Trainingset perfectly but fails to 
 >}}
 
 {{< figure
-    src="/images/notes/bias-variance/bias-variance-targets.png"
-    alt="Target diagrams illustrating different combinations of bias and variance"
-    caption="Visual representation of bias and variance. Bias represents the deviation from the target, while variance represents the spread of predictions."
-    width="480"
+    src="/images/notes/bias-variance/model-complexity-examples.png"
+    alt="Underfitting, appropriate fitting and overfitting in classification and regression"
+    caption="Illustration of different levels of model complexity in classification and regression tasks."
+    width="650"
 >}}
+
+
 
 The test error can be decomposed into three terms:
 
@@ -65,13 +67,13 @@ $$
 $$
 \bar{y}(\mathbf{x}) = \mathbb{E}[y \mid \mathbf{x}]
 $$
-The variance captures how much the model changes if it’s trained on a different trainingsets. It asks the question “how over-specialized the model is on that particular trainset?”. The Bias asks the question what is the inherent error obtained from the model even if infinite data is provided ?. The bias is model specific. Finally the noise is generated from the data distribution and it is unavoidable.
+The variance captures how much the model changes if it’s trained on a different trainingsets. It asks the question “how over-specialized the model is on that particular trainset?”. The Bias asks the question what is the inherent error obtained from the model even if infinite data is provided? The bias is model specific. Finally the noise is generated from the data distribution and it is unavoidable.
 
 {{< figure
-    src="/images/notes/bias-variance/model-complexity-examples.png"
-    alt="Underfitting, appropriate fitting and overfitting in classification and regression"
-    caption="Illustration of different levels of model complexity in classification and regression tasks."
-    width="650"
+    src="/images/notes/bias-variance/bias-variance-targets.png"
+    alt="Target diagrams illustrating different combinations of bias and variance"
+    caption="Visual representation of bias and variance. Bias represents the deviation from the target, while variance represents the spread of predictions."
+    width="480"
 >}}
 
 Often, there is a tradeoff between variance and bias. If the model is too simple with fewer parameters it may be highly biased towards a particular solution (but low variance) and have high train error, thus it underfits. If the model is too complex with many parameters can result in high variance across multiple trainingsets (but low bias), and thus overfitting. (though in modern deep learning, heavily over-parameterized models can sometimes enter a "double descent" regime where generalization actually improves again).
