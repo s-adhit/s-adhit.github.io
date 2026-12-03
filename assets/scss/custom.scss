@@ -1266,3 +1266,39 @@ html.theme-transitioning::view-transition-new(root) {
     outline-offset: 3px;
   }
 }
+
+/* Responsive article images */
+
+.article-content img,
+.home-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-inline: auto;
+}
+
+/* Figure layout */
+
+.article-content figure,
+.home-content figure {
+    max-width: 100%;
+    margin: 1.8rem auto;
+    text-align: center;
+}
+
+/* Image captions */
+
+.article-content figcaption,
+.home-content figcaption {
+    font-size: 0.85em;
+    line-height: 1.6;
+    color: var(--card-text-color-secondary, inherit);
+    opacity: 0.8;
+    text-align: center;
+    margin: 0.8rem auto 0;
+    max-width: 95%;
+}
+
+figcaption p {
+    margin: 0;
+}
