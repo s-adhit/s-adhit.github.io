@@ -7,8 +7,6 @@ tags:
   - Machine Learning
 ---
 
-# Perceptron Learning Algorithm
-
 ## Source
 
 - [Cornell CS4780 — The Perceptron](https://www.cs.cornell.edu/courses/cs4780/2023sp/lectures/lecturenote03.html)
@@ -44,7 +42,6 @@ Adding a misclassified positive point or subtracting a misclassified negative po
 
 ![Perceptron update diagram](/images/notes/perceptron/perceptron-update.png)
 
-*Illustration of a Perceptron update. (Left:) The hyperplane defined by $w_t$ misclassifies one red (-1) and one blue (+1) point. (Middle:) The red point $x$ is chosen and used for an update. Because its label is -1 we need to subtract $x$ from $w_t$. (Right:) The updated hyperplane $w_{t+1} = w_t - x$ separates the two classes and the Perceptron algorithm has converged.*
 
 ## Advantage
 
